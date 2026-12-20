@@ -1,0 +1,24 @@
+# Godot 4
+.godot/
+/android/
+
+# .NET / C# build output
+bin/
+obj/
+*.user
+.vs/
+.idea/
+
+# Exports
+export/
+export_presets.cfg
+*.pck
+*.zip
+
+# Test renders and recordings
+test_out/
+*.avi
+
+# OS files
+.DS_Store
+Thumbs.db

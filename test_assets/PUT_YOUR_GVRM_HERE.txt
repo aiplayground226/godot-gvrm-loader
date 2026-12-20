@@ -1,0 +1,7 @@
+Put your .gvrm avatar file(s) in this folder.
+The demo (demo/demo.tscn) loads the first .gvrm it finds here.
+The tests expect test_assets/avatar.gvrm.
+
+You can make a .gvrm with PoCoRA: https://gvrm.dev/pocora
+
+dance.fbx is the small hand-made dance loop from naruya/gvrm (MIT).
